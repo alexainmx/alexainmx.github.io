@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神秘电影观看播放_神秘悬疑电影在线高清观看_秘境影厅</title>
+<meta name="description" content="秘境影厅专注神秘电影观看播放，精选悬疑推理、奇幻秘境与心理惊悚片单，支持多端观看、片单筛选与观影指南，随时开启神秘之旅。">
+<meta name="keywords" content="神秘电影观看播放,神秘电影,悬疑电影在线观看,秘境影厅">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#111a2b;
+  --ink-2:#1d2a40;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#5b3fd6;
+  --brand-2:#8a6cff;
+  --accent:#2ec5b6;
+  --muted:#66738c;
+  --line:#e2e7f2;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(17,26,43,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.4rem, var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(17,26,43,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;font-size:1.15rem;letter-spacing:.06em}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;
+}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav.main a{color:#cfd7e8;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus-visible{color:#fff;border-color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#141d33 0%,#23305a 55%,#2b3d6e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(138,108,255,.35),transparent 55%),
+             radial-gradient(circle at 12% 80%,rgba(46,197,182,.25),transparent 50%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:3.6rem 0 4rem}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(46,197,182,.45);border-radius:999px;padding:.25rem .85rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 1rem}
+.hero h1 em{font-style:normal;color:#b6a6ff}
+.hero p{color:#d3dbec;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 22px rgba(91,63,214,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(91,63,214,.5)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14)}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.3rem}
+.stat-row b{display:block;font-size:1.5rem;color:#fff}
+.stat-row span{font-size:.82rem;color:#aeb9d2}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand);font-size:.82rem;letter-spacing:.16em;font-weight:700}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* filters */
+.tools{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,63,214,.3)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;min-width:min(100%,260px)}
+.search-box input{border:0;outline:0;background:transparent;padding:.35rem 0;width:100%;font-size:.95rem;color:var(--ink)}
+.search-box span{color:var(--muted);font-size:.85rem}
+
+/* film grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card figure{margin:0;position:relative;overflow:hidden;background:#0f1727}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(17,26,43,.78);color:#fff;
+  font-size:.75rem;border-radius:999px;padding:.2rem .7rem;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.55rem}
+.card-body h3{font-size:1.06rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.meta{font-size:.8rem;color:#8b97ad;display:flex;flex-wrap:wrap;gap:.5rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding-top:.75rem;margin-top:.3rem}
+.icon-btn{
+  background:transparent;border:1px solid var(--line);border-radius:10px;padding:.35rem .7rem;
+  font-size:.85rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#f1edff;border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.saved{background:#e6fbf7;border-color:var(--accent);color:#137f74}
+.spacer{flex:1}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.5vw,1.95rem);margin-top:0}
+.split p{color:var(--muted)}
+.ticks{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.ticks li{padding-left:1.7rem;position:relative;color:var(--ink-2)}
+.ticks li::before{
+  content:"✦";position:absolute;left:0;color:var(--brand-2);font-size:.95rem;
+}
+
+/* timeline */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.news article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:box-shadow .2s,transform .2s}
+.news article:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news time{font-size:.8rem;color:var(--brand);font-weight:600;letter-spacing:.04em}
+.news h3{font-size:1.05rem;margin:.5rem 0 .45rem}
+.news p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.2rem;transition:border-color .2s}
+.faq details[open]{border-color:var(--brand-2)}
+.faq summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq p{color:var(--muted);margin:.7rem 0 0;font-size:.93rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--ink) 0%,#26325a 100%);color:#fff;border-radius:24px;
+  padding:2.6rem 2rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta-band p{margin:0;color:#c6cfe4;max-width:38rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;padding:.65rem 1.1rem;min-width:220px;outline:0}
+.cta-form input::placeholder{color:#9fabca}
+.cta-form input:focus{border-color:var(--accent)}
+
+/* footer */
+footer.site{background:var(--ink);color:#a9b4cc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+footer.site a:hover{color:var(--accent)}
+.foot-brand p{font-size:.88rem;max-width:22rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* toast + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink-2);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:120;opacity:0;transition:transform .3s,opacity .3s;
+  pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 10px 24px rgba(91,63,214,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(12,18,32,.62);display:none;place-items:center;padding:1.2rem;z-index:130}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:20px;max-width:560px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+.modal-box h3{margin:.2rem 0 .6rem;font-size:1.25rem}
+.modal-box p{color:var(--muted);font-size:.94rem}
+.modal-close{float:right;border:0;background:var(--paper);border-radius:10px;padding:.3rem .7rem;color:var(--ink-2)}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:rgba(17,26,43,.98);border-bottom:1px solid rgba(255,255,255,.1);display:none;padding:.6rem 1.2rem 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .split{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.3rem}
+  .stat-row{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">秘</span>神秘电影</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">片单</a></li>
+        <li><a href="#spirit">观影心法</a></li>
+        <li><a href="#news">影讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">秘境影厅 · 神秘片单</span>
+        <h1 id="heroTitle">神秘电影观看播放，<em>从一个谜面开始</em></h1>
+        <p>我们只做一件事：把观众真正想追问的谜留在结尾。神秘电影观看播放入口在此，悬疑推理、奇幻秘境、心理惊悚与超自然奇谈分类清晰，支持按主题筛选、一键复制片单链接，多端均可流畅播放。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#films">进入片单</a>
+          <a class="btn btn-ghost" href="#spirit">先看观影心法</a>
+        </div>
+        <div class="stat-row">
+          <div><b>320+</b><span>部精选神秘题材影片</span></div>
+          <div><b>12</b><span>个主题标签持续更新</span></div>
+          <div><b>4K</b><span>高码率片源支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1200&q=80" alt="昏暗影厅里放映机投出光束，观众准备开始一场神秘电影观看播放" width="1200" height="825" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CURATED LIST</span>
+        <h2 id="filmsTitle">本期神秘电影观看播放片单</h2>
+        <p>按谜面类型划分，点选标签即时筛选；每张卡片都可点赞、收藏并复制分享链接，方便与朋友约定同一晚一起进入剧情。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+          <button class="chip" data-filter="奇幻" aria-pressed="false">奇幻秘境</button>
+          <button class="chip" data-filter="惊悚" aria-pressed="false">心理惊悚</button>
+          <button class="chip" data-filter="奇谈" aria-pressed="false">超自然奇谈</button>
+        </div>
+        <label class="search-box">
+          <span>搜索</span>
+          <input type="search" id="searchInput" placeholder="输入片名或关键词，如：雾、岛屿、时钟" aria-label="搜索片单">
+        </label>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-tag="悬疑" data-title="雾港的第七个证人">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="雾气笼罩的海港小镇夜景，悬疑电影《雾港的第七个证人》主画面" loading="lazy" width="800" height="500">
+            <span class="badge">悬疑推理</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾港的第七个证人</h3>
+            <p>一场潮汐带走所有脚印，六位证人各执一词，而第七个人从未出现在记录里。</p>
+            <div class="meta"><span>2026</span><span>128 分钟</span><span>豆瓣 8.4</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="1842">♥ <span class="num">1842</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="雾港的第七个证人">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻" data-title="钟楼之上的第十二夜">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="薄雾缭绕的山谷中矗立着古旧钟楼，奇幻电影《钟楼之上的第十二夜》画面" loading="lazy" width="800" height="500">
+            <span class="badge">奇幻秘境</span>
+          </figure>
+          <div class="card-body">
+            <h3>钟楼之上的第十二夜</h3>
+            <p>每当钟声敲响第十二下，山谷里就会多出一座从未存在过的房子。</p>
+            <div class="meta"><span>2025</span><span>135 分钟</span><span>豆瓣 8.1</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="1268">♥ <span class="num">1268</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="钟楼之上的第十二夜">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="惊悚" data-title="白噪音实验">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" alt="夜里幽暗森林中的微弱光亮，心理惊悚电影《白噪音实验》场景" loading="lazy" width="800" height="500">
+            <span class="badge">心理惊悚</span>
+          </figure>
+          <div class="card-body">
+            <h3>白噪音实验</h3>
+            <p>录音师在废弃疗养院录下声场，回放时却听见了自己尚未说出口的话。</p>
+            <div class="meta"><span>2026</span><span>112 分钟</span><span>豆瓣 7.9</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="934">♥ <span class="num">934</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="白噪音实验">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="逆时针的备忘录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=80" alt="桌面摊开的旧笔记本与计时器，悬疑推理影片《逆时针的备忘录》道具特写" loading="lazy" width="800" height="500">
+            <span class="badge">悬疑推理</span>
+          </figure>
+          <div class="card-body">
+            <h3>逆时针的备忘录</h3>
+            <p>律师接手一桩十年前的旧案，被害人留下的每一页笔记，日期都在往前翻。</p>
+            <div class="meta"><span>2024</span><span>121 分钟</span><span>豆瓣 8.7</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="2210">♥ <span class="num">2210</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="逆时针的备忘录">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻" data-title="沙海里的玻璃城">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=80" alt="日落时分起伏的沙丘，奇幻秘境电影《沙海里的玻璃城》主视觉" loading="lazy" width="800" height="500">
+            <span class="badge">奇幻秘境</span>
+          </figure>
+          <div class="card-body">
+            <h3>沙海里的玻璃城</h3>
+            <p>一支测绘队误入会随语言改变地形的沙漠，说错一句话，地图就要重画。</p>
+            <div class="meta"><span>2025</span><span>146 分钟</span><span>豆瓣 7.8</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="1105">♥ <span class="num">1105</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="沙海里的玻璃城">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇谈" data-title="旧宅的第九扇门">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80" alt="黄昏时分的老林与古宅轮廓，超自然奇谈影片《旧宅的第九扇门》" loading="lazy" width="800" height="500">
+            <span class="badge">超自然奇谈</span>
+          </figure>
+          <div class="card-body">
+            <h3>旧宅的第九扇门</h3>
+            <p>老宅只有八扇门，但每到月圆，走廊尽头便会多出一扇，门后是每个人的旧日。</p>
+            <div class="meta"><span>2026</span><span>104 分钟</span><span>豆瓣 8.0</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="1567">♥ <span class="num">1567</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="旧宅的第九扇门">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="惊悚" data-title="镜面回廊">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="雪山之上夜空与星轨，心理惊悚影片《镜面回廊》氛围画面" loading="lazy" width="800" height="500">
+            <span class="badge">心理惊悚</span>
+          </figure>
+          <div class="card-body">
+            <h3>镜面回廊</h3>
+            <p>美术馆的镜厅在闭馆后多出一条回廊，走进去的人，出来时都不记得自己是谁。</p>
+            <div class="meta"><span>2025</span><span>117 分钟</span><span>豆瓣 7.6</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="812">♥ <span class="num">812</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="镜面回廊">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇谈" data-title="雨夜的电报局">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="雨夜街灯下的老式建筑，超自然奇谈影片《雨夜的电报局》剧照" loading="lazy" width="800" height="500">
+            <span class="badge">超自然奇谈</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨夜的电报局</h3>
+            <p>废弃电报局在暴雨夜里仍会收报，收件人总是三年后的自己。</p>
+            <div class="meta"><span>2024</span><span>99 分钟</span><span>豆瓣 7.7</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-base="688">♥ <span class="num">688</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy" data-title="雨夜的电报局">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="spirit" aria-labelledby="spiritTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=80" alt="影院座椅与银幕光影，讲述神秘电影观看播放的观影心法" loading="lazy" width="1100" height="756">
+      </figure>
+      <div>
+        <h2 id="spiritTitle">神秘电影观看播放的三点心法</h2>
+        <p>神秘题材最怕的是“被剧透”与“被打断”。我们建议把一次完整的神秘电影观看播放当作一场约两小时的心理实验：关掉弹幕，调暗房间，把注意力交给画面里的每一个空镜。</p>
+        <ul class="ticks">
+          <li><strong>先看空间，再看人物。</strong>秘境与旧宅的格局往往就是谜面本身，门、窗、楼梯的朝向会提前告诉你答案。</li>
+          <li><strong>记下第一个反常细节。</strong>开场十分钟内出现的错位，九成情况下会在结尾回收。</li>
+          <li><strong>允许自己误判。</strong>神秘故事的价值不在猜中，而在被推翻之后重新理解前因后果。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWS &amp; NOTES</span>
+        <h2 id="newsTitle">近期影讯与片单动向</h2>
+        <p>关于神秘电影观看播放的排片、修复与专题更新，保持每周一次的节奏。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>《雾港的第七个证人》加映修复版</h3>
+          <p>片方补充了被剪去的潮汐长镜头，港口的雾层次更清晰，关键证词的呼吸声也得到了重新混录。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-10">2026 年 12 月 10 日</time>
+          <h3>奇幻秘境专题上线，新增六部作品</h3>
+          <p>本次专题聚焦“会随心境改变的地理”，从沙海到钟楼，收录了六部以空间叙事为核心的神秘电影。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>心理惊悚单元调整更新节奏</h3>
+          <p>考虑到该类目观后需要缓冲，心理惊悚单元改为每两周一次更新，并配套提供观后讨论提纲。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">HOW TO WATCH</span>
+        <h2 id="guideTitle">选择适合你的神秘电影观看播放方式</h2>
+        <p>不同设备、不同时段，观影的沉浸感差别很大。下面是三条常用路径，按自己的节奏选一条即可。</p>
+      </div>
+      <div class="news">
+        <article>
+          <h3>独处深夜场</h3>
+          <p>适合心理惊悚与超自然奇谈。建议戴耳机、房间只留屏幕光源，把音量控制在不刺耳但能听清环境声的位置。</p>
+        </article>
+        <article>
+          <h3>周末共看场</h3>
+          <p>适合悬疑推理。开播前约定“不暂停、不抢先说答案”，片尾统一讨论，神秘电影观看播放的乐趣会成倍放大。</p>
+        </article>
+        <article>
+          <h3>白昼奇幻场</h3>
+          <p>适合奇幻秘境。光线充足时更容易看清构建完整的世界细节，钟楼、沙海与镜厅的层次不会丢失。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">神秘电影观看播放常见问题</h2>
+        <p>点击问题展开查看，覆盖片源、筛选与收藏等日常使用细节。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>神秘电影观看播放对设备有要求吗？</summary>
+          <p>没有特殊要求。手机、平板与桌面浏览器均可播放，画面会按屏幕宽度自动适配；建议在稳定的网络环境下使用高码率片源，以获得更完整的暗部细节。</p>
+        </details>
+        <details>
+          <summary>片单筛选和搜索是实时的吗？</summary>
+          <p>是的。上方的主题标签与搜索框会即时过滤当前列表，输入片名中的任意词汇，例如“雾”“钟楼”，即可快速定位相关作品。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏会保存吗？</summary>
+          <p>点赞数字与收藏状态在本次访问中保持可见变化，方便你标记已经看过的作品；重新打开页面后恢复初始状态。</p>
+        </details>
+        <details>
+          <summary>为什么有些影片标注心理惊悚？</summary>
+          <p>心理惊悚更依赖氛围、声音与人物内心，而非直白画面。我们会在标签上提前说明，便于你按承受度选择观看时间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">订阅每周神秘片单</h2>
+          <p>留下邮箱，每周四收到最新神秘电影观看播放推荐与观后讨论提纲，不做无关推送。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <input type="email" id="joinEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="margin-bottom:.7rem"><span class="mark">秘</span>神秘电影</div>
+        <p>专注于神秘电影观看播放的策展型片单站，用标签、评述与观后讨论，把每一场谜题完整地交到观众手里。</p>
+      </div>
+      <div>
+        <h4>片单频道</h4>
+        <ul>
+          <li><a href="#films">悬疑推理</a></li>
+          <li><a href="#films">奇幻秘境</a></li>
+          <li><a href="#films">心理惊悚</a></li>
+          <li><a href="#films">超自然奇谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#spirit">观影心法</a></li>
+          <li><a href="#news">近期影讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">片单订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#main">站点介绍</a></li>
+          <li><a href="#faq">内容说明</a></li>
+          <li><a href="#join">反馈建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 神秘电影 · 秘境影厅</span>
+      <span>神秘电影观看播放 · 悬疑 · 奇幻 · 惊悚 · 奇谈</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">片单提示</h3>
+    <p id="modalText">内容已更新。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var grid = document.getElementById('filmGrid');
+  var empty = document.createElement('div');
+  empty.className = 'empty';
+  empty.textContent = '没有匹配的影片，换一个关键词试试，例如“雾”或“钟楼”。';
+  empty.hidden = true;
+  grid.appendChild(empty);
+
+  var activeFilter = 'all';
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeFilter === 'all' || card.dataset.tag === activeFilter;
+      var text = (card.dataset.title + ' ' + card.dataset.tag).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.base, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这部影片点赞' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏片单' : '已移出收藏片单');
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.dataset.title;
+      var link = location.origin + location.pathname + '#films';
+      var done = function(){ showToast('已复制《' + title + '》片单链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      openModal('订阅未完成', '请输入有效的邮箱地址，例如 name@example.com，我们会每周四为你推送神秘电影观看播放片单。');
+      joinEmail.focus();
+      return;
+    }
+    openModal('订阅成功', '我们已将 ' + v + ' 加入每周神秘片单订阅，感谢你对神秘电影观看播放的关注。');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "神秘电影",
+      "alternateName": "秘境影厅",
+      "url": "https://www.example.com/",
+      "description": "专注神秘电影观看播放的策展型片单站，提供悬疑推理、奇幻秘境、心理惊悚与超自然奇谈分类推荐。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "神秘电影",
+      "url": "https://www.example.com/",
+      "logo": "https://www.example.com/logo.png",
+      "description": "以神秘电影观看播放为核心的内容策划与观影服务品牌。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "神秘电影观看播放对设备有要求吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "没有特殊要求。手机、平板与桌面浏览器均可播放，画面会按屏幕宽度自动适配。" }
+        },
+        {
+          "@type": "Question",
+          "name": "片单筛选和搜索是实时的吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "是的，主题标签与搜索框会即时过滤当前列表，输入片名任意词汇即可快速定位。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
